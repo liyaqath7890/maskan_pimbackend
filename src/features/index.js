@@ -1,0 +1,47 @@
+import authenticationRouter from './authentication/index.js';
+import organizationRouter from './organization/index.js';
+import dashboardRouter from './dashboard/index.js';
+import productsRouter from './products/index.js';
+import catalogsRouter from './catalogs/index.js';
+import categoriesRouter from './categories/index.js';
+import brandsRouter from './brands/index.js';
+import attributesRouter from './attributes/index.js';
+import mediaRouter from './media/index.js';
+import pricingRouter from './pricing/index.js';
+import inventoryRouter from './inventory/index.js';
+import suppliersRouter from './suppliers/index.js';
+import localizationRouter from './localization/index.js';
+import workflowsRouter from './workflows/index.js';
+import integrationsRouter from './integrations/index.js';
+import channelsRouter from './channels/index.js';
+import importsRouter from './imports/index.js';
+import exportsRouter from './exports/index.js';
+import notificationsRouter from './notifications/index.js';
+import reportsRouter from './reports/index.js';
+import settingsRouter from './settings/index.js';
+import auditLogsRouter from './auditLogs/index.js';
+
+export default function registerRoutes(app) {
+  app.use('/api/v1/auth', authenticationRouter);
+app.use('/api/v1/organization', organizationRouter);
+app.use('/api/v1/dashboard', dashboardRouter);
+app.use('/api/v1/products', productsRouter);
+app.use('/api/v1/catalogs', catalogsRouter);
+app.use('/api/v1/categories', categoriesRouter);
+app.use('/api/v1/brands', brandsRouter);
+app.use('/api/v1/attributes', attributesRouter);
+app.use('/api/v1/media', mediaRouter);
+app.use('/api/v1/pricing', pricingRouter);
+app.use('/api/v1/inventory', inventoryRouter);
+app.use('/api/v1/suppliers', suppliersRouter);
+app.use('/api/v1/localization', localizationRouter);
+app.use('/api/v1/workflows', workflowsRouter);
+app.use('/api/v1/integrations', integrationsRouter);
+app.use('/api/v1/channels', channelsRouter);
+app.use('/api/v1/imports', importsRouter);
+app.use('/api/v1/exports', exportsRouter);
+app.use('/api/v1/notifications', notificationsRouter);
+app.use('/api/v1/reports', reportsRouter);
+app.use('/api/v1/settings', settingsRouter);
+app.use('/api/v1/auditLogs', auditLogsRouter);
+}

@@ -1,16 +1,16 @@
-import { Setting } from './setting.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class SettingRepository {
   async findAll(options = {}) {
-    return await Setting.findAll(options);
+    return await models.Setting.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Setting.findByPk(id, options);
+    return await models.Setting.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Setting.create(data, options);
+    return await models.Setting.create(data, options);
   }
 
   async update(id, data, options = {}) {

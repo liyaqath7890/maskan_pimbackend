@@ -1,16 +1,16 @@
-import { Approval } from './approval.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class ApprovalRepository {
   async findAll(options = {}) {
-    return await Approval.findAll(options);
+    return await models.Approval.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Approval.findByPk(id, options);
+    return await models.Approval.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Approval.create(data, options);
+    return await models.Approval.create(data, options);
   }
 
   async update(id, data, options = {}) {

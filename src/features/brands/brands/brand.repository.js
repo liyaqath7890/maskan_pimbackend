@@ -1,16 +1,16 @@
-import { Brand } from './brand.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class BrandRepository {
   async findAll(options = {}) {
-    return await Brand.findAll(options);
+    return await models.Brand.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Brand.findByPk(id, options);
+    return await models.Brand.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Brand.create(data, options);
+    return await models.Brand.create(data, options);
   }
 
   async update(id, data, options = {}) {

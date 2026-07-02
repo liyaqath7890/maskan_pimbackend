@@ -64,4 +64,19 @@ router.post(
   controller.refreshToken
 );
 
+router.post(
+  '/accept-invite',
+  controller.acceptInvite
+);
+
+router.post(
+  '/forgot-password',
+  controller.forgotPassword
+);
+
+router.post(
+  '/reset-password',
+  controller.resetPassword
+);
+
 export default router;

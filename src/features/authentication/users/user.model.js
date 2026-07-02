@@ -31,7 +31,22 @@ export default (sequelize) => {
     },
     password_hash: {
         type: DataTypes.STRING(255),
-        allowNull: false
+        allowNull: true,
+        validate: {
+            requirePasswordIfNotSaaS(value) {
+                if (!this.is_saas_user && !value) {
+                    throw new Error('Password is required for native users');
+                }
+            }
+        }
+    },
+    is_saas_user: {
+        type: DataTypes.BOOLEAN,
+        defaultValue: false
+    },
+    saas_user_id: {
+        type: DataTypes.STRING(255),
+        allowNull: true
     },
     user_code: {
         type: DataTypes.STRING(50)
@@ -44,6 +59,14 @@ export default (sequelize) => {
     },
     last_login_at: {
         type: DataTypes.DATE
+    },
+    reset_otp: {
+        type: DataTypes.STRING(10),
+        allowNull: true
+    },
+    reset_otp_expiry: {
+        type: DataTypes.DATE,
+        allowNull: true
     },
     status: {
         type: DataTypes.BOOLEAN,

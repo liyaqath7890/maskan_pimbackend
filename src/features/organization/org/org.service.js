@@ -17,6 +17,9 @@ export class OrgService {
   }
 
   async create(data, userContext = {}) {
+    if (!data.name && data.tenant_name) {
+      data.name = data.tenant_name;
+    }
     const record = await repository.create(data);
     
     // Broadcast event

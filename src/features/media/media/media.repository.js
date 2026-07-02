@@ -1,16 +1,16 @@
-import { Media } from './media.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class MediaRepository {
   async findAll(options = {}) {
-    return await Media.findAll(options);
+    return await models.Media.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Media.findByPk(id, options);
+    return await models.Media.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Media.create(data, options);
+    return await models.Media.create(data, options);
   }
 
   async update(id, data, options = {}) {

@@ -1,16 +1,16 @@
-import { Localization } from './localization.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class LocalizationRepository {
   async findAll(options = {}) {
-    return await Localization.findAll(options);
+    return await models.Localization.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Localization.findByPk(id, options);
+    return await models.Localization.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Localization.create(data, options);
+    return await models.Localization.create(data, options);
   }
 
   async update(id, data, options = {}) {

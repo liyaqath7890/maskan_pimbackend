@@ -1,16 +1,16 @@
-import { Auth } from './auth.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class AuthRepository {
   async findAll(options = {}) {
-    return await Auth.findAll(options);
+    return await models.Auth.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Auth.findByPk(id, options);
+    return await models.Auth.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Auth.create(data, options);
+    return await models.Auth.create(data, options);
   }
 
   async update(id, data, options = {}) {

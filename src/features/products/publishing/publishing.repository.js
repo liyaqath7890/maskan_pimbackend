@@ -1,16 +1,16 @@
-import { Publishing } from './publishing.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class PublishingRepository {
   async findAll(options = {}) {
-    return await Publishing.findAll(options);
+    return await models.Publishing.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Publishing.findByPk(id, options);
+    return await models.Publishing.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Publishing.create(data, options);
+    return await models.Publishing.create(data, options);
   }
 
   async update(id, data, options = {}) {

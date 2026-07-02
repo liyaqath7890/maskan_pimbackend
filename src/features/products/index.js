@@ -7,6 +7,7 @@ import digitalProductsRouter from './digitalProducts/digitalProduct.routes.js';
 import lifecycleRouter from './lifecycle/lifecycle.routes.js';
 import approvalsRouter from './approvals/approval.routes.js';
 import publishingRouter from './publishing/publishing.routes.js';
+import familiesRouter from './families/family.routes.js';
 
 const router = Router();
 
@@ -18,5 +19,6 @@ router.use('/digitalproducts', digitalProductsRouter);
 router.use('/lifecycle', lifecycleRouter);
 router.use('/approvals', approvalsRouter);
 router.use('/publishing', publishingRouter);
+router.use('/families', familiesRouter);
 
 export default router;

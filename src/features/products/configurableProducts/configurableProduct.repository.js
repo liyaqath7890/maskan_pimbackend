@@ -1,16 +1,16 @@
-import { ConfigurableProduct } from './configurableProduct.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class ConfigurableProductRepository {
   async findAll(options = {}) {
-    return await ConfigurableProduct.findAll(options);
+    return await models.ConfigurableProduct.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await ConfigurableProduct.findByPk(id, options);
+    return await models.ConfigurableProduct.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await ConfigurableProduct.create(data, options);
+    return await models.ConfigurableProduct.create(data, options);
   }
 
   async update(id, data, options = {}) {

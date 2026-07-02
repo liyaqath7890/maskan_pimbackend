@@ -1,16 +1,16 @@
-import { Notification } from './notification.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class NotificationRepository {
   async findAll(options = {}) {
-    return await Notification.findAll(options);
+    return await models.Notification.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Notification.findByPk(id, options);
+    return await models.Notification.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Notification.create(data, options);
+    return await models.Notification.create(data, options);
   }
 
   async update(id, data, options = {}) {

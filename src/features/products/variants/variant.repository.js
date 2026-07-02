@@ -1,16 +1,16 @@
-import { Variant } from './variant.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class VariantRepository {
   async findAll(options = {}) {
-    return await Variant.findAll(options);
+    return await models.Variant.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Variant.findByPk(id, options);
+    return await models.Variant.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Variant.create(data, options);
+    return await models.Variant.create(data, options);
   }
 
   async update(id, data, options = {}) {

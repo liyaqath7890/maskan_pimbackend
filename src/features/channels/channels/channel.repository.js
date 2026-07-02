@@ -1,16 +1,16 @@
-import { Channel } from './channel.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class ChannelRepository {
   async findAll(options = {}) {
-    return await Channel.findAll(options);
+    return await models.Channel.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Channel.findByPk(id, options);
+    return await models.Channel.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Channel.create(data, options);
+    return await models.Channel.create(data, options);
   }
 
   async update(id, data, options = {}) {

@@ -1,16 +1,16 @@
-import { Catalog } from './catalog.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class CatalogRepository {
   async findAll(options = {}) {
-    return await Catalog.findAll(options);
+    return await models.Catalog.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Catalog.findByPk(id, options);
+    return await models.Catalog.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Catalog.create(data, options);
+    return await models.Catalog.create(data, options);
   }
 
   async update(id, data, options = {}) {

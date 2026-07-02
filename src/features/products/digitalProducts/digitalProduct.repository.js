@@ -1,16 +1,16 @@
-import { DigitalProduct } from './digitalProduct.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class DigitalProductRepository {
   async findAll(options = {}) {
-    return await DigitalProduct.findAll(options);
+    return await models.DigitalProduct.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await DigitalProduct.findByPk(id, options);
+    return await models.DigitalProduct.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await DigitalProduct.create(data, options);
+    return await models.DigitalProduct.create(data, options);
   }
 
   async update(id, data, options = {}) {

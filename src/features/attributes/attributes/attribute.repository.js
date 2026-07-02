@@ -1,16 +1,16 @@
-import { Attribute } from './attribute.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class AttributeRepository {
   async findAll(options = {}) {
-    return await Attribute.findAll(options);
+    return await models.Attribute.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Attribute.findByPk(id, options);
+    return await models.Attribute.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Attribute.create(data, options);
+    return await models.Attribute.create(data, options);
   }
 
   async update(id, data, options = {}) {

@@ -90,6 +90,12 @@ import notificationModelInit from '../../features/notifications/notifications/no
 import reportModelInit from '../../features/reports/reports/report.model.js';
 import settingModelInit from '../../features/settings/settings/setting.model.js';
 import auditLogModelInit from '../../features/auditLogs/auditLogs/auditLog.model.js';
+import familyModelInit from '../../features/products/families/family.model.js';
+import assetTypeModelInit from '../../features/media/assetTypes/assetType.model.js';
+import assetFamilyModelInit from '../../features/media/assetFamilies/assetFamily.model.js';
+import assetModelInit from '../../features/media/assets/asset.model.js';
+import unitModelInit from '../../features/units/units/unit.model.js';
+
 
 export const initializeDatabaseModels = () => {
   registerModel('Tenant', tenantModelInit);
@@ -126,6 +132,11 @@ export const initializeDatabaseModels = () => {
   registerModel('Report', reportModelInit);
   registerModel('Setting', settingModelInit);
   registerModel('AuditLog', auditLogModelInit);
+  registerModel('Family', familyModelInit);
+  registerModel('AssetType', assetTypeModelInit);
+  registerModel('AssetFamily', assetFamilyModelInit);
+  registerModel('Asset', assetModelInit);
+  registerModel('Unit', unitModelInit);
   associateModels();
 };
 

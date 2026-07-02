@@ -1,16 +1,16 @@
-import { Workflow } from './workflow.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class WorkflowRepository {
   async findAll(options = {}) {
-    return await Workflow.findAll(options);
+    return await models.Workflow.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Workflow.findByPk(id, options);
+    return await models.Workflow.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Workflow.create(data, options);
+    return await models.Workflow.create(data, options);
   }
 
   async update(id, data, options = {}) {

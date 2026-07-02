@@ -1,16 +1,16 @@
-import { Supplier } from './supplier.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class SupplierRepository {
   async findAll(options = {}) {
-    return await Supplier.findAll(options);
+    return await models.Supplier.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Supplier.findByPk(id, options);
+    return await models.Supplier.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Supplier.create(data, options);
+    return await models.Supplier.create(data, options);
   }
 
   async update(id, data, options = {}) {

@@ -1,16 +1,16 @@
-import { Report } from './report.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class ReportRepository {
   async findAll(options = {}) {
-    return await Report.findAll(options);
+    return await models.Report.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Report.findByPk(id, options);
+    return await models.Report.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Report.create(data, options);
+    return await models.Report.create(data, options);
   }
 
   async update(id, data, options = {}) {

@@ -1,16 +1,16 @@
-import { Export } from './export.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class ExportRepository {
   async findAll(options = {}) {
-    return await Export.findAll(options);
+    return await models.Export.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Export.findByPk(id, options);
+    return await models.Export.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Export.create(data, options);
+    return await models.Export.create(data, options);
   }
 
   async update(id, data, options = {}) {

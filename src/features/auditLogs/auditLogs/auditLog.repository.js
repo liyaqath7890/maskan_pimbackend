@@ -1,16 +1,16 @@
-import { AuditLog } from './auditLog.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class AuditLogRepository {
   async findAll(options = {}) {
-    return await AuditLog.findAll(options);
+    return await models.AuditLog.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await AuditLog.findByPk(id, options);
+    return await models.AuditLog.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await AuditLog.create(data, options);
+    return await models.AuditLog.create(data, options);
   }
 
   async update(id, data, options = {}) {

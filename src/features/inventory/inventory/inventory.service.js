@@ -1,6 +1,7 @@
 import repository from './inventory.repository.js';
 import { SocketService } from '../../../shared/services/socket.service.js';
 import { AuditService } from '../../../shared/services/audit.service.js';
+import { ApiError } from '../../../utils/helpers/ApiError.utils.js';
 
 export class InventoryService {
   async getAll(query = {}) {
@@ -11,7 +12,7 @@ export class InventoryService {
   async getById(id) {
     const record = await repository.findById(id);
     if (!record) {
-      throw new Error('Inventory not found');
+      throw new ApiError(404, 'Inventory not found');
     }
     return record;
   }
@@ -37,7 +38,7 @@ export class InventoryService {
   async update(id, data, userContext = {}) {
     const record = await repository.update(id, data);
     if (!record) {
-      throw new Error('Inventory not found');
+      throw new ApiError(404, 'Inventory not found');
     }
 
     SocketService.broadcast('inventory:updated', record);
@@ -56,7 +57,7 @@ export class InventoryService {
   async delete(id, userContext = {}) {
     const deleted = await repository.delete(id);
     if (!deleted) {
-      throw new Error('Inventory not found');
+      throw new ApiError(404, 'Inventory not found');
     }
 
     SocketService.broadcast('inventory:deleted', { id });

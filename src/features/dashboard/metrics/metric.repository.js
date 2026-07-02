@@ -1,16 +1,16 @@
-import { Metric } from './metric.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class MetricRepository {
   async findAll(options = {}) {
-    return await Metric.findAll(options);
+    return await models.Metric.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Metric.findByPk(id, options);
+    return await models.Metric.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Metric.create(data, options);
+    return await models.Metric.create(data, options);
   }
 
   async update(id, data, options = {}) {

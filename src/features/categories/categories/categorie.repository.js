@@ -1,16 +1,16 @@
-import { Categorie } from './categorie.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class CategorieRepository {
   async findAll(options = {}) {
-    return await Categorie.findAll(options);
+    return await models.Categorie.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Categorie.findByPk(id, options);
+    return await models.Categorie.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Categorie.create(data, options);
+    return await models.Categorie.create(data, options);
   }
 
   async update(id, data, options = {}) {

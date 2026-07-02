@@ -1,16 +1,16 @@
-import { Org } from './org.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class OrgRepository {
   async findAll(options = {}) {
-    return await Org.findAll(options);
+    return await models.Org.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Org.findByPk(id, options);
+    return await models.Org.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Org.create(data, options);
+    return await models.Org.create(data, options);
   }
 
   async update(id, data, options = {}) {

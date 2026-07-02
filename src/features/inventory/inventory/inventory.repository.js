@@ -1,16 +1,16 @@
-import { Inventory } from './inventory.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class InventoryRepository {
   async findAll(options = {}) {
-    return await Inventory.findAll(options);
+    return await models.Inventory.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Inventory.findByPk(id, options);
+    return await models.Inventory.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Inventory.create(data, options);
+    return await models.Inventory.create(data, options);
   }
 
   async update(id, data, options = {}) {

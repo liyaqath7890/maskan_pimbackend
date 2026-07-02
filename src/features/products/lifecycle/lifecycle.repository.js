@@ -1,16 +1,16 @@
-import { Lifecycle } from './lifecycle.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class LifecycleRepository {
   async findAll(options = {}) {
-    return await Lifecycle.findAll(options);
+    return await models.Lifecycle.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Lifecycle.findByPk(id, options);
+    return await models.Lifecycle.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Lifecycle.create(data, options);
+    return await models.Lifecycle.create(data, options);
   }
 
   async update(id, data, options = {}) {

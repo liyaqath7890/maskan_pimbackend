@@ -1,16 +1,16 @@
-import { Bundle } from './bundle.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class BundleRepository {
   async findAll(options = {}) {
-    return await Bundle.findAll(options);
+    return await models.Bundle.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Bundle.findByPk(id, options);
+    return await models.Bundle.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Bundle.create(data, options);
+    return await models.Bundle.create(data, options);
   }
 
   async update(id, data, options = {}) {

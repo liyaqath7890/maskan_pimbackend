@@ -1,16 +1,16 @@
-import { Pricing } from './pricing.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class PricingRepository {
   async findAll(options = {}) {
-    return await Pricing.findAll(options);
+    return await models.Pricing.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Pricing.findByPk(id, options);
+    return await models.Pricing.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Pricing.create(data, options);
+    return await models.Pricing.create(data, options);
   }
 
   async update(id, data, options = {}) {

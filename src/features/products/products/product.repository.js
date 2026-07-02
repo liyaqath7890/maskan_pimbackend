@@ -1,16 +1,16 @@
-import { Product } from './product.model.js';
+import { models } from '../../../shared/database/models.js';
 
 export class ProductRepository {
   async findAll(options = {}) {
-    return await Product.findAll(options);
+    return await models.Product.findAll(options);
   }
 
   async findById(id, options = {}) {
-    return await Product.findByPk(id, options);
+    return await models.Product.findByPk(id, options);
   }
 
   async create(data, options = {}) {
-    return await Product.create(data, options);
+    return await models.Product.create(data, options);
   }
 
   async update(id, data, options = {}) {
